@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_home">
+
+    <!-- O ID tem de ser exatamente @id/nav_home para corresponder ao menu inferior -->
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.app.popegym.fragments.HomeFragment"
+        android:label="Início" />
+
+    <fragment
+        android:id="@+id/nav_treinos"
+        android:name="com.app.popegym.fragments.TreinosFragment"
+        android:label="Treinos" />
+
+    <fragment
+        android:id="@+id/nav_planos"
+        android:name="com.app.popegym.fragments.MeusPlanosFragment"
+        android:label="Planos" />
+
+    <fragment
+        android:id="@+id/nav_aulas"
+        android:name="com.app.popegym.fragments.AulasFragment"
+        android:label="Aulas Coletivas" />
+
+    <fragment
+        android:id="@+id/nav_checkin"
+        android:name="com.app.popegym.fragments.CheckinFragment"
+        android:label="Check-in" />
+
+    <fragment
+        android:id="@+id/nav_evolucao"
+        android:name="com.app.popegym.fragments.EvolucaoFragment"
+        android:label="Evolução Física" />
+
+</navigation>

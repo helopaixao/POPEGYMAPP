@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:background="@drawable/bg_card_rounded"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:elevation="4dp">
+
+    <TextView
+        android:id="@+id/txtNomeAula"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nome da Aula"
+        android:textColor="#0088FF"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txtDetalhesAula"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="14dp"
+        android:text="Detalhes da aula..."
+        android:textColor="#C0D0E8"
+        android:textSize="14sp" />
+
+    <Button
+        android:id="@+id/btnAcaoAula"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:backgroundTint="#0088FF"
+        android:text="Inscrever-se"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold" />
+
+</LinearLayout>
